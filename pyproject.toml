@@ -1,0 +1,12 @@
+[project]
+name = "comuni-immaginati"
+version = "0.1.0"
+description = "Randomly generator yourself a comune in Piemonte that (probably) doesn't exist."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.15",
+]
