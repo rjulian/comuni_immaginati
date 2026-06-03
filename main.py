@@ -21,7 +21,7 @@ def split_by_vowel(word: str) -> list:
     return syllables
 
 
-def generate_random_comune(comuni: list, number_of_comuni: int = 5) -> None:
+def generate_random_comune(comuni: list, number_of_comuni: int = 3) -> None:
     """Take three comuni and combine them crudely."""
     comuni_mapping = {}
     final_comune = []
